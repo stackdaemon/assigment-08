@@ -10,7 +10,7 @@ const handleInstall = () => {
     if (Array.isArray(existingList)) {
       const isDuplicate =existingList.some(c=>c.id ===singleCard.id)
       if(isDuplicate){
-        alert("sory vai")
+        alert("✅ App installed successfully!")
         return 
       }
       // যদি আগেই array থাকে
@@ -69,8 +69,8 @@ const handleInstall = () => {
           </div>
 
           {/* <Link to='' className=" "> */}
-            <button onClick={handleInstall} className="bg-[#00d390] rounded-md py-2 px-3 text-white text-lg cursor-pointer">
-              Install Now (291 MB)
+            <button  onClick={handleInstall} className="bg-[#00d390] rounded-md py-2 px-3 text-white text-lg cursor-pointer">
+              Install Now ( {singleCard.size} MB)
             </button>
           {/* </Link> */}
         </div>
