@@ -1,0 +1,82 @@
+import React from 'react';
+import { Link } from 'react-router';
+
+const SingleDetails = ({singleCard}) => {
+
+const handleInstall = () => {
+    const existingList = JSON.parse(localStorage.getItem('installation'));
+    let updatedList = [];
+
+    if (Array.isArray(existingList)) {
+      const isDuplicate =existingList.some(c=>c.id ===singleCard.id)
+      if(isDuplicate){
+        alert("sory vai")
+        return 
+      }
+      // যদি আগেই array থাকে
+      updatedList = [...existingList, singleCard];
+    } else if (existingList) {
+      // যদি object থাকে
+      updatedList = [existingList, singleCard];
+    } else {
+      // কিছুই না থাকলে
+      updatedList = [singleCard];
+    }
+
+    localStorage.setItem('installation', JSON.stringify(updatedList));
+    // alert("✅ App installed successfully!");
+  };
+
+
+
+
+
+
+     return (
+          <div className=" flex max-md:flex-col justify-start bg-base-100 shadow-sm p-5">
+        <div className="">
+          <figure className="bg-gray-100 p-3 px-10  rounded-md h-full">
+          <img className="" src={singleCard.image} alt="Movie" />
+        </figure>
+        </div>
+        <div className=" w-full">
+          <div className=" md:ml-20 max-md:mt-5">
+          <h2 className="  font-semibold text-3xl">{singleCard.title}</h2>
+          <p className="font-medium ">
+            Developed by
+            <span className="text-violet-800"> {singleCard.companyName}</span>
+          </p>
+          <div className="divider "></div>
+          {/* daownload card  */}
+          <div className="flex items-center gap-10 mb-5">
+             
+            <div className="space-y-3"> 
+              <img src="/download.png" alt="" />
+              <p>Downloads</p>
+              <p className="text-4xl font-bold ">{singleCard.downloads}M</p>
+            </div>
+            <div className="space-y-3"> 
+              <img src="/star.png" alt="" />
+              <p>Average Ratings</p>
+              <p className="text-4xl font-bold ">{singleCard.ratingAvg}</p>
+            </div>
+            <div className="space-y-3"> 
+              <img src="/like.png" alt="" />
+              <p>Total Reviews</p>
+              <p className="text-4xl font-bold ">{singleCard.reviews}K</p>
+            </div>
+            
+          </div>
+
+          {/* <Link to='' className=" "> */}
+            <button onClick={handleInstall} className="bg-[#00d390] rounded-md py-2 px-3 text-white text-lg cursor-pointer">
+              Install Now (291 MB)
+            </button>
+          {/* </Link> */}
+        </div>
+        </div>
+      </div>
+     );
+};
+
+export default SingleDetails;

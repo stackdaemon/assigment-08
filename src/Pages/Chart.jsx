@@ -1,9 +1,6 @@
 import React from 'react';
 
-
-const AllCards = () => {
-
-     
+const Chart = () => {
      return (
           <div>
                
@@ -11,4 +8,4 @@ const AllCards = () => {
      );
 };
 
-export default AllCards;
+export default Chart;
