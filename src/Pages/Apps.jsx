@@ -1,9 +1,11 @@
 import React, { useState } from "react";
 import useCard from "../Hooks/useCard";
 import SixCard from "../Layouts/sixCard";
+import SkeletonLoader from "./SkeletonLoader";
 
-const App = () => {
-  const { card } = useCard();
+const Apps = () => {
+  const { card ,loading} = useCard();
+
   
   const [search, setSearch] = useState('');
   const cardTrim = search.trim().toLocaleLowerCase();
@@ -44,13 +46,16 @@ const App = () => {
         </label>
         {/* close search */}
       </div>
-      <div className="grid  grid-cols-1 md:grid-cols-2 lg:grid-cols-4  gap-5">
+      {
+        loading?<SkeletonLoader count={16}></SkeletonLoader>:<div className="grid  grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4  gap-5 mb-10">
         {searchedCard.map((item) => (
           <SixCard item={item} key={item.id}></SixCard>
         ))}
       </div>
+        
+      }
     </div>
   );
 };
 
-export default App;
+export default Apps;

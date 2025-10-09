@@ -1,15 +1,17 @@
 import { createBrowserRouter } from "react-router";
 import Root from "../Root/Root";
 import Home from "../Pages/Home";
-import App from "../Pages/App";
+import App from "../Pages/Apps";
 import Installation from "../Pages/Installation";
 import CardsDetails from "../Pages/CardsDetails";
+import Error404 from "../Pages/Error404";
 
 
 const router = createBrowserRouter([
   {
     path: "/",
     element:<Root></Root>,
+    errorElement:<Error404></Error404>,
     children:[
       {
         index:true,
@@ -21,7 +23,7 @@ const router = createBrowserRouter([
         element:<Home></Home>,
       },
       {
-        path:'/app',
+        path:'/apps',
         element:<App></App>
       },
       {
@@ -31,6 +33,10 @@ const router = createBrowserRouter([
       {
         path:'/cardsDetails/:id',
         element:<CardsDetails></CardsDetails>
+      },
+      {
+        path:"*",
+        element:<Error404></Error404>
       }
     ]
   

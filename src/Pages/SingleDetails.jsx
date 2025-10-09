@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { Link } from "react-router";
+import { toast } from "react-toastify";
 import {
   Bar,
   BarChart,
@@ -39,7 +40,9 @@ const SingleDetails = ({ singleCard }) => {
 
     localStorage.setItem("installation", JSON.stringify(updatedList));
     setIsInstalled(true); // disable the button
-    alert("✅ App installed successfully!");
+    toast.success("✅ App installed successfully!",{
+      position:"top-center"
+    });
   };
 
   return (

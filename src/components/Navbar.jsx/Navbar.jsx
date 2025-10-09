@@ -35,7 +35,7 @@ const Navbar = () => {
             </NavLink>
           </li>
           <li>
-            <NavLink className="mr-8 text-base font-medium" to="/app">
+            <NavLink className="mr-8 text-base font-medium" to="/apps">
               Apps
             </NavLink>
           </li>
@@ -59,7 +59,7 @@ const Navbar = () => {
             </NavLink>
           </li>
           <li>
-            <NavLink className="mr-10 text-base font-medium" to="/app">
+            <NavLink className="mr-10 text-base font-medium" to="/apps">
               Apps
             </NavLink>
           </li>
