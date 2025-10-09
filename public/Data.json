@@ -1,40 +1,42 @@
 [
   {
-    "id": 1,
-    "image": "https://i.ibb.co.com/Y7fDZL1z/pubg-png.png",
-    "title": "PUBG",
-    "companyName": "Google LLC",
-    "description": "Save your notes, lists, and reminders easily.",
-    "size": 25,
-    "reviews": 66,
-    "ratingAvg": 4.7,
-    "downloads": 9,
-    "ratings": [
-      { "name": "1 star", "count": 50 },
-      { "name": "2 star", "count": 30 },
-      { "name": "3 star", "count": 100 },
-      { "name": "4 star", "count": 500 },
-      { "name": "5 star", "count": 1820 }
-    ]
-  },
+  "id": 1,
+  "image": "https://i.ibb.co.com/Y7fDZL1z/pubg-png.png",
+  "title": "PUBG",
+  "companyName": "Google LLC",
+  "description": "PUBG, short for PlayerUnknown's Battlegrounds, is one of the most popular and immersive battle royale games available today, bringing an unprecedented level of excitement and strategy to mobile and PC gamers alike. Developed by the renowned Google LLC, PUBG combines fast-paced combat, tactical gameplay, and a visually stunning environment to deliver an adrenaline-pumping gaming experience that appeals to casual players and competitive gamers alike. In PUBG, players are dropped onto a vast and detailed battlefield where survival is the ultimate goal. The game begins with players parachuting onto a large island filled with diverse terrains, including urban zones, forests, rivers, and open fields. Each match starts with dozens of players, sometimes up to a hundred, all vying for the top spot, creating a dynamic and unpredictable environment where no two games are ever the same. One of PUBG's most defining features is its realistic weapons and gear system. Players must scavenge for a wide variety of firearms, melee weapons, and tactical equipment, including armor, medical supplies, and attachments, to gain an advantage over their opponents. The game emphasizes strategic decision-making, as choosing the right weapon, positioning yourself in advantageous locations, and managing resources effectively can mean the difference between victory and defeat. Another hallmark of PUBG is its shrinking play zone mechanic, which gradually forces players into closer proximity, increasing tension and ensuring that matches remain fast-paced and exciting. This innovative feature prevents camping strategies and encourages players to stay alert, constantly adapting to new threats. PUBG also offers multiple game modes, including solo, duo, and squad battles, allowing players to team up with friends or test their skills individually. The game’s dynamic weather conditions and day-night cycles add further layers of complexity and realism, challenging players to adjust their strategies according to visibility and terrain conditions. Beyond gameplay, PUBG’s community-driven events, regular updates, and competitive tournaments make it a continually evolving platform, keeping players engaged and invested over long periods. Its graphics engine delivers highly detailed visuals, realistic animations, and smooth performance, making every firefight and exploration thrilling and immersive. PUBG is not just a game; it’s a social and competitive experience that encourages teamwork, ",
+  "size": 25,
+  "reviews": 66,
+  "ratingAvg": 4.7,
+  "downloads": 9,
+  "ratings": [
+    { "name": "1 star", "count": 50 },
+    { "name": "2 star", "count": 30 },
+    { "name": "3 star", "count": 100 },
+    { "name": "4 star", "count": 500 },
+    { "name": "5 star", "count": 1820 }
+  ]
+}
+,
   {
-    "id": 2,
-    "image": "https://i.ibb.co.com/xZHcCfL/grammarly-removebg-preview.png",
-    "title": "Grammarly",
-    "companyName": "Grammarly, Inc.",
-    "description": "Check grammar and spelling in real-time.",
-    "size": 20,
-    "reviews": 72,
-    "ratingAvg": 4.6,
-    "downloads": 3,
-    "ratings": [
-      { "name": "1 star", "count": 60 },
-      { "name": "2 star", "count": 40 },
-      { "name": "3 star", "count": 150 },
-      { "name": "4 star", "count": 600 },
-      { "name": "5 star", "count": 2150 }
-    ]
-  },
+  "id": 2,
+  "image": "https://i.ibb.co.com/xZHcCfL/grammarly-removebg-preview.png",
+  "title": "Grammarly",
+  "companyName": "Grammarly, Inc.",
+  "description": "Grammarly is a powerful, AI-driven writing assistant designed to help individuals, students, professionals, and businesses craft clear, effective, and error-free writing. Developed by Grammarly, Inc., this tool provides real-time grammar, spelling, punctuation, and style suggestions to ensure that your writing communicates your ideas confidently and professionally. Whether you are composing emails, creating content, drafting reports, or writing essays, Grammarly acts as a personal writing coach, highlighting errors, suggesting improvements, and offering explanations to enhance your understanding of the language. One of Grammarly’s most valuable features is its advanced grammar and punctuation checker, which detects even subtle mistakes that can often be overlooked. It provides clear suggestions on corrections while explaining the reasoning behind them, helping users not just fix errors but also improve their writing skills over time. Grammarly also offers vocabulary enhancement recommendations, allowing writers to replace overused words with more precise or impactful alternatives, making text more engaging and effective. For professional or academic writing, Grammarly includes tone detection, clarity-focused sentence rewrites, and style consistency checks, ensuring that the content matches the intended audience and purpose. Additionally, Grammarly’s plagiarism detection feature is an essential tool for students, educators, and content creators, helping to maintain originality and credibility by scanning content against billions of web pages and academic sources. The tool seamlessly integrates with popular platforms, including Microsoft Word, Google Docs, Gmail, social media platforms, and browser extensions, enabling users to write confidently wherever they are. Grammarly’s user-friendly interface ensures that even beginners can use the tool efficiently, while advanced settings allow professionals to customize feedback based on preferred style guides such as APA, MLA, or Chicago. The application is continually updated with new AI improvements, ensuring that it stays at the forefront of language technology. Beyond error correction, Grammarly fosters better communication, helping users convey their ideas more clearly and persuasively, whether in professional correspondence, academic assignments, or creative writing. Its combination of real-time suggestions, educational feedback, and comprehensive reporting makes it an indispensable tool for anyone seeking to elevate their writing quality. With Grammarly, users can write with confidence, knowing that their messages, documents, and content are polished, professional, and effective in conveying their intended meaning.",
+  "size": 20,
+  "reviews": 72,
+  "ratingAvg": 4.6,
+  "downloads": 3,
+  "ratings": [
+    { "name": "1 star", "count": 60 },
+    { "name": "2 star", "count": 40 },
+    { "name": "3 star", "count": 150 },
+    { "name": "4 star", "count": 600 },
+    { "name": "5 star", "count": 2150 }
+  ]
+}
+,
   {
     "id": 3,
     "image": "https://i.ibb.co.com/67zf7Hkj/honey-removebg-preview.png",

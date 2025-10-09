@@ -3,6 +3,7 @@ import React, { useEffect, useState } from "react";
 
 const Installation = () => {
   const [installation, setInstallation] = useState([]);
+  console.log(installation)
   const [sortOrder, setSortOrder] = useState("Sort By Size");
  console.log(installation)
   useEffect(() => {
@@ -44,7 +45,7 @@ const handleUnstall =(id)=>{
           Explore All Trending Apps on the Market developed by us
         </p>
       </div>
-      <div className="flex justify-between items-center">
+      <div className="flex justify-between items-center mb-10">
         <h3 className="text-2xl  font-semibold">
           ( {sortItem.length} ) Apps Found{" "}
         </h3>
