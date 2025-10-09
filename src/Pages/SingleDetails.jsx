@@ -1,11 +1,10 @@
-import React from "react";
+import React, { useState, useEffect } from "react";
 import { Link } from "react-router";
 import {
   Bar,
   BarChart,
   CartesianGrid,
   Legend,
-  Rectangle,
   ResponsiveContainer,
   Tooltip,
   XAxis,
@@ -13,49 +12,54 @@ import {
 } from "recharts";
 
 const SingleDetails = ({ singleCard }) => {
-  console.log(singleCard);
+  const [isInstalled, setIsInstalled] = useState(false);
+
+  useEffect(() => {
+    // check if this app is already installed
+    const existingList = JSON.parse(localStorage.getItem("installation"));
+    if (Array.isArray(existingList)) {
+      const alreadyInstalled = existingList.some((c) => c.id === singleCard.id);
+      setIsInstalled(alreadyInstalled);
+    }
+  }, [singleCard.id]);
+
   const handleInstall = () => {
+    if (isInstalled) return; // if already installed, do nothing
+
     const existingList = JSON.parse(localStorage.getItem("installation"));
     let updatedList = [];
 
     if (Array.isArray(existingList)) {
-      const isDuplicate = existingList.some((c) => c.id === singleCard.id);
-      if (isDuplicate) {
-        alert("✅ App installed successfully!");
-        return;
-      }
-      // যদি আগেই array থাকে
       updatedList = [...existingList, singleCard];
     } else if (existingList) {
-      // যদি object থাকে
       updatedList = [existingList, singleCard];
     } else {
-      // কিছুই না থাকলে
       updatedList = [singleCard];
     }
 
     localStorage.setItem("installation", JSON.stringify(updatedList));
-    // alert("✅ App installed successfully!");
+    setIsInstalled(true); // disable the button
+    alert("✅ App installed successfully!");
   };
 
   return (
     <div>
       {/* singleCard details section  */}
       <div className=" flex max-md:flex-col justify-start bg-base-100 shadow-sm p-5">
-        <div className="">
-          <figure className="bg-gray-100 p-3 px-10  rounded-md h-full">
-            <img className="" src={singleCard.image} alt="Movie" />
+        <div>
+          <figure className="bg-gray-100 p-3 px-10 rounded-md h-full">
+            <img src={singleCard.image} alt="Movie" />
           </figure>
         </div>
         <div className=" w-full">
           <div className=" md:ml-20 max-md:mt-5">
-            <h2 className="  font-semibold text-3xl">{singleCard.title}</h2>
-            <p className="font-medium ">
+            <h2 className="font-semibold text-3xl">{singleCard.title}</h2>
+            <p className="font-medium">
               Developed by
               <span className="text-violet-800"> {singleCard.companyName}</span>
             </p>
             <div className="divider "></div>
-            {/* daownload card  */}
+            {/* download card */}
             <div className="flex items-center gap-10 mb-5">
               <div className="space-y-3">
                 <img src="/download.png" alt="" />
@@ -74,24 +78,28 @@ const SingleDetails = ({ singleCard }) => {
               </div>
             </div>
 
-            {/* <Link to='' className=" "> */}
             <button
               onClick={handleInstall}
-              className="bg-[#00d390] rounded-md py-2 px-3 text-white text-lg cursor-pointer"
+              disabled={isInstalled}
+              className={`rounded-md py-2 px-3 text-white text-lg cursor-pointer ${
+                isInstalled ? "bg-[#009666] cursor-not-allowed" : "bg-[#00d390]"
+              }`}
             >
-              Install Now ( {singleCard.size} MB)
+              {isInstalled
+                ? "Installed"
+                : `Install Now (${singleCard.size} MB)`}
             </button>
-            {/* </Link> */}
           </div>
         </div>
       </div>
-      {/* Rechat section  */}
+
+      {/* Recharts section */}
       <div className="my-20">
         <h2 className="text-2xl font-semibold mb-5">Ratings</h2>
         <ResponsiveContainer width="100%" height={400}>
           <BarChart
             data={singleCard.ratings}
-            layout="vertical" //
+            layout="vertical"
             margin={{ top: 20, right: 30, left: 20, bottom: 20 }}
           >
             <CartesianGrid strokeDasharray="3 3" />
@@ -103,9 +111,10 @@ const SingleDetails = ({ singleCard }) => {
           </BarChart>
         </ResponsiveContainer>
       </div>
+
       {/* Description section */}
       <div className="mb-10">
-        <h1 className="text-4xl font-semibold mb-2"> Description</h1>
+        <h1 className="text-4xl font-semibold mb-2">Description</h1>
         <p>{singleCard.description}</p>
       </div>
     </div>
