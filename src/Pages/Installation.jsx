@@ -5,11 +5,11 @@ import useCard from "../Hooks/useCard";
 import Loading from "./Loading";
 
 const Installation = () => {
-  const {card,loading}=useCard()
+  const { card, loading } = useCard();
   const [installation, setInstallation] = useState([]);
-  console.log(installation)
+
   const [sortOrder, setSortOrder] = useState("Sort By Size");
- console.log(installation)
+
   useEffect(() => {
     const saveList = JSON.parse(localStorage.getItem("installation"));
     if (Array.isArray(saveList)) {
@@ -19,38 +19,38 @@ const Installation = () => {
     }
   }, []);
 
-const sortItem =(()=>{
-     if(sortOrder==='size-asc'){
-          return [...installation].sort((a,b)=>a.downloads - b.downloads)
-     }
-     else if (sortOrder==='size-dasc'){
-          return [...installation].sort((a,b)=> b.downloads -a.downloads)
-     }
-     else{
-        return installation
-     }
-})()
+  const sortItem = (() => {
+    if (sortOrder === "size-asc") {
+      return [...installation].sort((a, b) => a.downloads - b.downloads);
+    } else if (sortOrder === "size-dasc") {
+      return [...installation].sort((a, b) => b.downloads - a.downloads);
+    } else {
+      return installation;
+    }
+  })();
 
-const handleUnstall =(id)=>{
-  const existingList = JSON.parse(localStorage.getItem('installation'));
-    let updatedList = existingList.filter(c=>c.id !==id )
-    let unstallApp = installation.find(install=>install.id = id)
-    setInstallation(updatedList)
-    toast(` ${unstallApp.title} Unstall Successfully `)
-    localStorage.setItem('installation',JSON.stringify(updatedList))
-}
+  const handleUnstall = (id) => {
+    const existingList = JSON.parse(localStorage.getItem("installation"));
+    let updatedList = existingList.filter((c) => c.id !== id);
+    let unstallApp = installation.find((install) => (install.id = id));
+    setInstallation(updatedList);
+    toast(`🗑️ ${unstallApp.title} Unstall Successfully `);
+    localStorage.setItem("installation", JSON.stringify(updatedList));
+  };
 
-if (loading){
-  return <Loading></Loading>
-}
-
+  if (loading) {
+    return <Loading></Loading>;
+  }
 
   return (
     <div className="mt-20 w-11/12 mx-auto">
-       <div className="text-center leading-10 md:p-16 p-4 ">
-        <h1 className="md:text-4xl text-3xl font-semibold">Your Installed Apps</h1>
+      <title>Hero Apps || Installation</title>
+      <div className="text-center leading-10 md:p-16 p-4 ">
+        <h1 className="md:text-4xl text-3xl font-semibold">
+          Your Installed Apps
+        </h1>
         <p className="text-[#99a3ad] max-sm:text-sm max-sm:mt-1">
-        Explore All Trending Apps on the Market developed by us
+          Explore All Trending Apps on the Market developed by us
         </p>
       </div>
       <div className="flex justify-between items-center max-sm:flex-col-reverse md:mb-10 mb-5 px-3">
@@ -71,13 +71,18 @@ if (loading){
         </label>
       </div>
       {sortItem.map((card) => (
-        <div key={card.id} className="flex justify-between items-center  bg-white my-5 md:p-5 rounded-md p-3">
+        <div
+          key={card.id}
+          className="flex justify-between items-center  bg-white my-5 md:p-5 rounded-md p-3"
+        >
           <div className="flex gap-3 items-center">
             <figure className="bg-gray-100 p-3 rounded-md">
               <img className="md:w-[80px] w-[50px] " src={card.image} alt="" />
             </figure>
             <div>
-              <h2 className="md:text-2xl text-lg font-semibold">{card.title}</h2>
+              <h2 className="md:text-2xl text-lg font-semibold">
+                {card.title}
+              </h2>
               <div className="flex md:gap-4 gap-2 mt-3">
                 <div className="font-bold text-[#00d390] flex md:text-lg text-sm  items-center">
                   <span>
@@ -97,7 +102,10 @@ if (loading){
               </div>
             </div>
           </div>
-          <button onClick={()=>handleUnstall(card.id)} className="bg-[#00d390] py-2 md:px-3  px-2 rounded-md cursor-pointer text-white font-semibold md:text-lg">
+          <button
+            onClick={() => handleUnstall(card.id)}
+            className="bg-[#00d390] py-2 md:px-3  px-2 rounded-md cursor-pointer text-white font-semibold md:text-lg"
+          >
             Unstall
           </button>
         </div>

@@ -1,7 +1,10 @@
-import { Github } from "lucide-react";
+import { Github, House } from "lucide-react";
 import React from "react";
 import { Link, NavLink } from "react-router";
 import logo from '../../assets/logo.png'
+import { FaAppStore } from "react-icons/fa";
+import { MdInstallDesktop } from "react-icons/md";
+import { TbHomeDot } from "react-icons/tb";
 
 const Navbar = () => {
   return (
@@ -54,19 +57,19 @@ const Navbar = () => {
       </div>
       <div className="navbar-center hidden lg:flex">
         <ul className=" px-1 flex justify-center items-center md">
-          <li>
+          <li >
             <NavLink className="mr-10 text-base font-medium" to="/">
-              Home
+             <TbHomeDot className="inline w-5"  />  Home
             </NavLink>
           </li>
           <li>
             <NavLink className="mr-10 text-base font-medium" to="/apps">
-              Apps
+             <FaAppStore className="inline w-5"/>  Apps
             </NavLink>
           </li>
           <li>
             <NavLink className="mr-10 text-base font-medium" to="/installation">
-              Installation
+             <MdInstallDesktop className="inline w-5" />  Installation
             </NavLink>
           </li>
         </ul>

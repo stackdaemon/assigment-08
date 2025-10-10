@@ -48,7 +48,9 @@ if(loading){
 
 
   return (
+     
     <div className="w-11/12 mx-auto mt-20">
+      <title>Hero Apps || Apps</title>
        <div className="text-center leading-10 md:p-16 p-4 ">
         <h1 className="md:text-4xl text-3xl font-semibold">Our All Applications</h1>
         <p className="text-[#99a3ad] max-sm:text-sm max-sm:mt-1">

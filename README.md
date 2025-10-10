@@ -1,16 +1,95 @@
-# React + Vite
+# 🧩 App Name: Hero.IO - Your Smart App Store
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📖 Description
+Hero.IO is a modern and responsive web application that lets users explore, search, and install different apps.  
+It acts as a demo App Store UI, displaying app details, reviews, ratings, and installation features.
 
-Currently, two official plugins are available:
+### Features
+- Display Top-Rated Apps
+- Live Search Functionality
+- Responsive Review Chart (Recharts)
+- LocalStorage-Based Installation & Uninstallation
+- Toast Notifications (Install/Uninstall)
+- Sorting by Downloads (High-Low / Low-High)
+- Fully Responsive Layout
+- Custom 404 Page for Invalid Routes
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## ⚙️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| Category | Tools / Libraries |
+|-----------|------------------|
+| Frontend | React.js (Vite) |
+| Styling | Tailwind CSS |
+| Routing | React Router |
+| Charts | Recharts |
+| Toast Notifications | React-Toastify |
+| State Management | React useState, useEffect |
+| Data Storage | LocalStorage |
+| Deployment | Netlify |
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📱 Pages Overview
+
+1. 🏠 Home Page
+   - Banner with App Store / Play Store buttons
+   - States Cards Section
+   - Top Apps Section (8 Apps)
+   - “Show All” button navigates to All Apps Page
+
+2. 📋 All Apps Page
+   - Live Search + Total App Count
+   - Filtered results (Case-insensitive)
+   - “No App Found” message for unmatched search
+   - Click to view App Details
+
+3. 📊 App Details Page
+   - Full App Information
+   - Install Button (toast + disable after click)
+   - Review Chart (Recharts)
+   - Description Section
+
+4. 📥 My Installation Page
+   - Installed Apps displayed from localStorage
+   - Uninstall Button + Toast Notification
+   - Sort Dropdown (Downloads High-Low / Low-High)
+
+5. ⚠️ Error Page
+   - Custom 404 Page for invalid routes
+
+---
+
+## 🧠 LocalStorage Features
+- When an app is installed → it’s saved in localStorage.  
+- Installed apps are shown in “My Installation” page.  
+- If already installed → button stays disabled (“Installed”).  
+- Uninstall removes from both UI and localStorage.  
+
+---
+
+## 🚀 Deployment
+- Fully deployed using Netlify  
+- Run npm run build for production build  
+- Routing handled properly to prevent 404 on reload
+
+---
+
+## 🧱 Commit Examples
+1. feat: create project structure and basic layout
+2. add: header, footer and home page UI
+3. feat: all apps page with live search
+4. feat: app details page with chart and toast
+5. fix: responsive issues and deploy to netlify
+
+---
+
+## 👨‍💻 Developer
+Author: MD:RIFAT HASAN  
+GitHub: [https://github.com/stackdaemon](https://github.com/stackdaemon)
+
+## 
+- [🌐 Live Link](https://hero-apps-08.netlify.app/) 
+
+# Let's Code and Achieve your Dream 🎯

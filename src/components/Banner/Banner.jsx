@@ -21,13 +21,13 @@ const Banner = () => {
         </p>
         <div className="flex justify-center items-center gap-5">
           <a href="https://play.google.com/store" target="_blank">
-            <button className=" py-2 px-3 rounded-md border border-gray-300  cursor-pointer ">
+            <button className=" hover:scale-105  transition duration-500 hover:shadow-md py-2 px-3 rounded-md border border-gray-300  cursor-pointer ">
               <img className="inline mr-1" src={play} alt="" />
               <span> Contribute</span>
             </button>
           </a>
           <a href="https://www.apple.com/app-store/" target="_blank">
-            <button className=" py-2 px-3 rounded-md border border-gray-300  cursor-pointer ">
+            <button className=" hover:scale-105 transition duration-500 hover:shadow-md py-2 px-3 rounded-md border border-gray-300  cursor-pointer ">
               <img className="inline mr-2" src={app} alt="" />
               <span> App Store</span>
             </button>

@@ -87,7 +87,7 @@ const SingleDetails = ({ singleCard }) => {
               onClick={handleInstall}
               disabled={isInstalled}
               className={`rounded-md py-2 px-3 text-white text-lg cursor-pointer ${
-                isInstalled ? "bg-[#009666] cursor-not-allowed" : "bg-[#00d390]"
+                isInstalled ? "bg-[#038d61] cursor-not-allowed" : "bg-[#00d390]"
               }`}
             >
               {isInstalled

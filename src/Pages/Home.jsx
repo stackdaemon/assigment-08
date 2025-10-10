@@ -19,6 +19,7 @@ const Home = () => {
   }
   return (
     <div>
+      <title>Hero Apps || Home </title>
       <Banner></Banner>
       <div>
         {/* title  */}
