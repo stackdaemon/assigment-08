@@ -1,5 +1,6 @@
 import { Download, Star } from "lucide-react";
 import React, { useEffect, useState } from "react";
+import { toast } from "react-toastify";
 
 const Installation = () => {
   const [installation, setInstallation] = useState([]);
@@ -31,6 +32,9 @@ const handleUnstall =(id)=>{
   const existingList = JSON.parse(localStorage.getItem('installation'));
     let updatedList = existingList.filter(c=>c.id !==id )
     setInstallation(updatedList)
+    toast("Unstall Successfully !",{
+      position:"top-center"
+    })
     localStorage.setItem('installation',JSON.stringify(updatedList))
 }
 

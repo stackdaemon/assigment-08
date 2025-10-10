@@ -2,7 +2,7 @@ import React from "react";
 import { useParams } from "react-router";
 import useCard from "../Hooks/useCard";
 import SingleDetails from "./SingleDetails";
-import Chart from "./Chart";
+
 
 const CardsDetails = () => {
   const { id } = useParams();
@@ -13,7 +13,7 @@ const CardsDetails = () => {
   return (
     <div className="mt-20 w-11/12 mx-auto">
       <SingleDetails   singleCard={singleCard}></SingleDetails>
-      <Chart></Chart>
+
     </div>
   );
 };

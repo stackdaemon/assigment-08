@@ -26,24 +26,24 @@ const Navbar = () => {
           </div>
           <ul
             tabIndex={0}
-            className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow "
+            className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-4 w-52 p-2 shadow  md  "
           >
             {/* smal devisee */}
             <li>
-            <NavLink className="mr-8 text-base font-medium" to="/">
-              Home
-            </NavLink>
-          </li>
-          <li>
-            <NavLink className="mr-8 text-base font-medium" to="/apps">
-              Apps
-            </NavLink>
-          </li>
-          <li>
-            <NavLink className="mr-8 text-base font-medium" to="/installation">
-              Installation
-            </NavLink>
-          </li>
+              <NavLink className=" text-base font-medium" to="/">
+                Home
+              </NavLink>
+            </li>
+            <li>
+              <NavLink className=" text-base font-medium" to="/apps">
+                Apps
+              </NavLink>
+            </li>
+            <li>
+              <NavLink className=" text-base font-medium" to="/installation">
+                Installation
+              </NavLink>
+            </li>
           </ul>
         </div>
         <Link to="/" className="flex  items-center gap-1">

@@ -41,7 +41,7 @@ const SingleDetails = ({ singleCard }) => {
     localStorage.setItem("installation", JSON.stringify(updatedList));
     setIsInstalled(true); // disable the button
     toast.success("✅ App installed successfully!",{
-      position:"top-center"
+      
     });
   };
 
@@ -50,8 +50,10 @@ const SingleDetails = ({ singleCard }) => {
       {/* singleCard details section  */}
       <div className=" flex max-md:flex-col justify-start bg-base-100 shadow-sm p-5">
         <div>
-          <figure className="bg-gray-100 p-3 px-10 rounded-md h-full">
-            <img src={singleCard.image} alt="Movie" />
+          <figure className="bg-gray-100 p-3 px-10 rounded-md  h-full flex justify-center items-center">
+            <div className="w-[220px] h-[220px]">
+              <img className=" object-cover  " src={singleCard.image} alt="Movie" />
+            </div>
           </figure>
         </div>
         <div className=" w-full">
@@ -110,7 +112,7 @@ const SingleDetails = ({ singleCard }) => {
             <YAxis dataKey="name" type="category" />
             <Tooltip />
             <Legend />
-            <Bar dataKey="count" fill="#ff9800" barSize={20} />
+            <Bar dataKey="count" fill="#ff9800" barSize={30} />
           </BarChart>
         </ResponsiveContainer>
       </div>
