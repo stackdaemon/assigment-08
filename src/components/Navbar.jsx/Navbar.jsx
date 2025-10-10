@@ -35,16 +35,19 @@ const Navbar = () => {
             {/* smal devisee */}
             <li>
               <NavLink className=" text-base font-medium" to="/">
+                  <TbHomeDot className="inline w-5"  />
                 Home
               </NavLink>
             </li>
             <li>
               <NavLink className=" text-base font-medium" to="/apps">
+               <FaAppStore className="inline w-5"/>
                 Apps
               </NavLink>
             </li>
             <li>
               <NavLink className=" text-base font-medium" to="/installation">
+              <MdInstallDesktop className="inline w-5" />
                 Installation
               </NavLink>
             </li>
