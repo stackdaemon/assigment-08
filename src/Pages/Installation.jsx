@@ -1,8 +1,11 @@
 import { Download, Star } from "lucide-react";
 import React, { useEffect, useState } from "react";
 import { toast } from "react-toastify";
+import useCard from "../Hooks/useCard";
+import Loading from "./Loading";
 
 const Installation = () => {
+  const {card,loading}=useCard()
   const [installation, setInstallation] = useState([]);
   console.log(installation)
   const [sortOrder, setSortOrder] = useState("Sort By Size");
@@ -31,14 +34,15 @@ const sortItem =(()=>{
 const handleUnstall =(id)=>{
   const existingList = JSON.parse(localStorage.getItem('installation'));
     let updatedList = existingList.filter(c=>c.id !==id )
+    let unstallApp = installation.find(install=>install.id = id)
     setInstallation(updatedList)
-    toast("Unstall Successfully !",{
-      position:"top-center"
-    })
+    toast(` ${unstallApp.title} Unstall Successfully `)
     localStorage.setItem('installation',JSON.stringify(updatedList))
 }
 
-
+if (loading){
+  return <Loading></Loading>
+}
 
 
   return (

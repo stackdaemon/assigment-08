@@ -4,6 +4,7 @@ import useCard from "../Hooks/useCard";
 import SixCard from "../Layouts/sixCard";
 import SkeletonLoader from "./SkeletonLoader";
 import NotFound from "./NotFound";
+import Loading from "./Loading";
 
 const Apps = () => {
   const { card, loading, } = useCard();
@@ -35,10 +36,17 @@ useEffect(() => {
       );
       setFilteredCard(results);
       setSearchLoading(false);
-    }, 400); 
+    },600); 
 
     return () => clearTimeout(timeout);
   }, [search, card]);
+
+if(loading){
+  return <Loading></Loading>
+}
+
+
+
   return (
     <div className="w-11/12 mx-auto mt-20">
        <div className="text-center leading-10 md:p-16 p-4 ">
@@ -81,7 +89,7 @@ useEffect(() => {
       </div>
 
       {loading || searchLoading ? ( 
-        <SkeletonLoader count={card.length} />
+        <SkeletonLoader count={filteredCard.length || 16} />
       ) : filteredCard.length === 0 ? ( 
         <NotFound />
       ) : (

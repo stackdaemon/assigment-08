@@ -1,17 +1,22 @@
 import React from "react";
 import Banner from "../components/Banner/Banner";
 import Hero from "../components/Banner/Banner";
-// import { useLoaderData } from 'react-router';
+
 import SixCard from "../Layouts/sixCard";
 import useCard from "../Hooks/useCard";
 import { Link } from "react-router";
 import SkeletonLoader from "./SkeletonLoader";
+import Loading from "./Loading";
 
 const Home = () => {
   // const data=useLoaderData()
   const { card, error, loading } = useCard();
 
   const slicData = card.slice(0, 8);
+
+    if (loading) {
+    return <Loading></Loading>;
+  }
   return (
     <div>
       <Banner></Banner>
@@ -26,7 +31,7 @@ const Home = () => {
 
         {/* six card   */}
         {
-          loading?<SkeletonLoader></SkeletonLoader>: <div className="grid grid-cols-1 sm:grid-cols-2  md:grid-cols-3 lg:grid-cols-4 w-11/12 mx-auto gap-6 mb-10">
+          loading? <SkeletonLoader></SkeletonLoader>: <div className="grid grid-cols-1 sm:grid-cols-2  md:grid-cols-3 lg:grid-cols-4 w-11/12 mx-auto gap-6 mb-10">
           {slicData.map((item) => (
             <SixCard key={item.id} item={item}></SixCard>
           ))}

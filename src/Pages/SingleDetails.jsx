@@ -42,9 +42,7 @@ const SingleDetails = ({ singleCard }) => {
 
     localStorage.setItem("installation", JSON.stringify(updatedList));
     setIsInstalled(true); 
-    toast.success("✅ App installed successfully!",{
-      position:"top-center"
-    });
+    toast.success(` ${singleCard.title} is installed successfully!`);
   };
 
   return (

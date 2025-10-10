@@ -1,5 +1,5 @@
 import React from "react";
-import { useNavigate } from "react-router";
+import { Link, useNavigate } from "react-router";
 import appError from "../assets/App-Error.png"
 
 const NotFound = () => {
@@ -8,7 +8,7 @@ const NotFound = () => {
 
   return (
     <div className="">
-      <div className="text-center mt-10">
+      <div className="text-center mt-20">
         <img className="inline mb-4" src={appError} alt="" />
         <h2 className="text-3xl font-bold">OPPS!! APP NOT FOUND</h2>
         <p>
@@ -17,7 +17,9 @@ const NotFound = () => {
         </p>
       </div>
       <div className="flex justify-center items-center mt-5 pb-5">
+          <Link to='/apps'>
           <button onClick={()=> navigate(-1)} className="text-center btn text-white bg-gradient-to-r from-[#632EE3] to-[#9F62F2]">Go Back</button >
+          </Link>
         </div>
     </div>
   );
