@@ -9,12 +9,11 @@ import SkeletonLoader from "./SkeletonLoader";
 import Loading from "./Loading";
 
 const Home = () => {
-  // const data=useLoaderData()
   const { card, error, loading } = useCard();
 
   const slicData = card.slice(0, 8);
 
-    if (loading) {
+  if (loading) {
     return <Loading></Loading>;
   }
   return (
@@ -31,13 +30,15 @@ const Home = () => {
         </div>
 
         {/* six card   */}
-        {
-          loading? <SkeletonLoader></SkeletonLoader>: <div className="grid grid-cols-1 sm:grid-cols-2  md:grid-cols-3 lg:grid-cols-4 w-11/12 mx-auto gap-6 mb-10">
-          {slicData.map((item) => (
-            <SixCard key={item.id} item={item}></SixCard>
-          ))}
-        </div>
-        }
+        {loading ? (
+          <SkeletonLoader></SkeletonLoader>
+        ) : (
+          <div className="grid grid-cols-1 sm:grid-cols-2  md:grid-cols-3 lg:grid-cols-4 w-11/12 mx-auto gap-6 mb-10">
+            {slicData.map((item) => (
+              <SixCard key={item.id} item={item}></SixCard>
+            ))}
+          </div>
+        )}
         {/* see all btn */}
         <div className="flex justify-center  items-center mb-5">
           <Link to="/apps">
@@ -45,7 +46,7 @@ const Home = () => {
               to="/app"
               className="  bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)] py-2 px-3 rounded-md cursor-pointer text-white "
             >
-             Show All
+              Show All
             </button>
           </Link>
         </div>

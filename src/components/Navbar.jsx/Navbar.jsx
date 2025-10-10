@@ -52,7 +52,7 @@ const Navbar = () => {
         </div>
         <Link to="/" className="flex  items-center gap-1">
           <img className="w-10 h-10" src={logo} alt="" />
-          <h1 className="font-semibold text-lg text-violet-700">HERO.IO</h1>
+          <h1 className="font-semibold text-lg bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent">HERO.IO</h1>
         </Link>
       </div>
       <div className="navbar-center hidden lg:flex">
