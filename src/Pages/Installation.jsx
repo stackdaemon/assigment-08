@@ -41,7 +41,9 @@ const Installation = () => {
   if (loading) {
     return <Loading></Loading>;
   }
-
+// if(sortItem.length===0){
+//   return <p>No app yet</p>
+// }
   return (
     <div className="mt-20 w-11/12 mx-auto">
       <title>Hero Apps || Installation</title>
@@ -55,7 +57,7 @@ const Installation = () => {
       </div>
       <div className="flex justify-between items-center max-sm:flex-col-reverse md:mb-10 mb-5 px-3">
         <h3 className="md:text-2xl max-sm:mt-2 font-semibold">
-          ( {sortItem.length} ) Apps Found{" "}
+          ( {sortItem.length} ) Apps Found
         </h3>
         <label className="form-control w-full max-w-xs">
           <select
@@ -70,7 +72,11 @@ const Installation = () => {
           </select>
         </label>
       </div>
-      {sortItem.map((card) => (
+      {
+        sortItem.length===0?
+        <p className="text-center text-2xl text-gray-400 mb-5"> You have No app installed !</p>:
+      
+      sortItem.map((card) => (
         <div
           key={card.id}
           className="flex justify-between items-center  bg-white my-5 md:p-5 rounded-md p-3"
