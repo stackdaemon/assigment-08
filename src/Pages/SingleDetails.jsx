@@ -1,6 +1,9 @@
 import React, { useState, useEffect } from "react";
 import { Link } from "react-router";
 import { toast } from "react-toastify";
+import download from '../assets/download.png'
+import star from '../assets/star.png'
+import like from '../assets/like.png'
 import {
   Bar,
   BarChart,
@@ -16,7 +19,6 @@ const SingleDetails = ({ singleCard }) => {
   const [isInstalled, setIsInstalled] = useState(false);
 
   useEffect(() => {
-    // check if this app is already installed
     const existingList = JSON.parse(localStorage.getItem("installation"));
     if (Array.isArray(existingList)) {
       const alreadyInstalled = existingList.some((c) => c.id === singleCard.id);
@@ -25,7 +27,7 @@ const SingleDetails = ({ singleCard }) => {
   }, [singleCard.id]);
 
   const handleInstall = () => {
-    if (isInstalled) return; // if already installed, do nothing
+    if (isInstalled) return; 
 
     const existingList = JSON.parse(localStorage.getItem("installation"));
     let updatedList = [];
@@ -39,9 +41,9 @@ const SingleDetails = ({ singleCard }) => {
     }
 
     localStorage.setItem("installation", JSON.stringify(updatedList));
-    setIsInstalled(true); // disable the button
+    setIsInstalled(true); 
     toast.success("✅ App installed successfully!",{
-      
+      position:"top-center"
     });
   };
 
@@ -67,17 +69,17 @@ const SingleDetails = ({ singleCard }) => {
             {/* download card */}
             <div className="flex items-center gap-10 mb-5">
               <div className="space-y-3">
-                <img src="/download.png" alt="" />
+                <img src={download} alt="" />
                 <p>Downloads</p>
                 <p className="text-4xl font-bold ">{singleCard.downloads}M</p>
               </div>
               <div className="space-y-3">
-                <img src="/star.png" alt="" />
+                <img src={star} alt="" />
                 <p>Average Ratings</p>
                 <p className="text-4xl font-bold ">{singleCard.ratingAvg}</p>
               </div>
               <div className="space-y-3">
-                <img src="/like.png" alt="" />
+                <img src={like} alt="" />
                 <p>Total Reviews</p>
                 <p className="text-4xl font-bold ">{singleCard.reviews}K</p>
               </div>
@@ -99,13 +101,13 @@ const SingleDetails = ({ singleCard }) => {
       </div>
 
       {/* Recharts section */}
-      <div className="my-20">
+      <div className="my-20 px-5">
         <h2 className="text-2xl font-semibold mb-5">Ratings</h2>
         <ResponsiveContainer width="100%" height={400}>
           <BarChart
             data={singleCard.ratings}
             layout="vertical"
-            margin={{ top: 20, right: 30, left: 20, bottom: 20 }}
+            margin={{ top: 20, right: 30, left: 10, bottom: 20 }}
           >
             <CartesianGrid strokeDasharray="3 3" />
             <XAxis type="number" />
@@ -120,7 +122,8 @@ const SingleDetails = ({ singleCard }) => {
       {/* Description section */}
       <div className="mb-10">
         <h1 className="text-4xl font-semibold mb-2">Description</h1>
-        <p>{singleCard.description}</p>
+        <p className="text-[#606264] text-justify">{singleCard.description}  </p>
+        
       </div>
     </div>
   );

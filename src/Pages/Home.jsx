@@ -17,9 +17,9 @@ const Home = () => {
       <Banner></Banner>
       <div>
         {/* title  */}
-        <div className="text-center my-10 leading-10">
-          <h1 className="text-4xl font-bold">Trending Apps</h1>
-          <p className="text-[#627382]">
+        <div className="text-center my-10 leading-10 px-5">
+          <h1 className="md:text-4xl text-2xl font-bold">Trending Apps</h1>
+          <p className="text-[#627382] text-sm max-sm:mt-2">
             Explore All Trending Apps on the Market developed by us
           </p>
         </div>
@@ -39,7 +39,7 @@ const Home = () => {
               to="/app"
               className="  bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)] py-2 px-3 rounded-md cursor-pointer text-white "
             >
-              See All Cards
+             Show All
             </button>
           </Link>
         </div>

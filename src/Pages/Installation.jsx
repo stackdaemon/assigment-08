@@ -43,14 +43,14 @@ const handleUnstall =(id)=>{
 
   return (
     <div className="mt-20 w-11/12 mx-auto">
-      <div className="text-center leading-10 p-16">
-        <h1 className="text-4xl font-semibold">Your Installed Apps</h1>
-        <p className="text-[#99a3ad]">
-          Explore All Trending Apps on the Market developed by us
+       <div className="text-center leading-10 md:p-16 p-4 ">
+        <h1 className="md:text-4xl text-3xl font-semibold">Your Installed Apps</h1>
+        <p className="text-[#99a3ad] max-sm:text-sm max-sm:mt-1">
+        Explore All Trending Apps on the Market developed by us
         </p>
       </div>
-      <div className="flex justify-between items-center mb-10">
-        <h3 className="text-2xl  font-semibold">
+      <div className="flex justify-between items-center max-sm:flex-col-reverse md:mb-10 mb-5 px-3">
+        <h3 className="md:text-2xl max-sm:mt-2 font-semibold">
           ( {sortItem.length} ) Apps Found{" "}
         </h3>
         <label className="form-control w-full max-w-xs">
@@ -67,33 +67,33 @@ const handleUnstall =(id)=>{
         </label>
       </div>
       {sortItem.map((card) => (
-        <div key={card.id} className="flex justify-between items-center  bg-white my-5 p-5 rounded-md">
+        <div key={card.id} className="flex justify-between items-center  bg-white my-5 md:p-5 rounded-md p-3">
           <div className="flex gap-3 items-center">
             <figure className="bg-gray-100 p-3 rounded-md">
-              <img className="w-[80px]" src={card.image} alt="" />
+              <img className="md:w-[80px] w-[50px] " src={card.image} alt="" />
             </figure>
             <div>
-              <h2 className="text-2xl font-semibold">{card.title}</h2>
-              <div className="flex gap-4 mt-3">
-                <div className="font-bold text-[#00d390] flex text-lg">
+              <h2 className="md:text-2xl text-lg font-semibold">{card.title}</h2>
+              <div className="flex md:gap-4 gap-2 mt-3">
+                <div className="font-bold text-[#00d390] flex md:text-lg text-sm  items-center">
                   <span>
-                    <Download className="w-5"></Download>
+                    <Download className="md:w-5 w-3"></Download>
                   </span>
                   <span>{card.downloads} M</span>
                 </div>
-                <div className="font-bold text-[#ff8811] flex text-lg">
+                <div className="font-bold text-[#ff8811] flex md:text-lg  text-sm items-center">
                   <span>
-                    <Star className="w-5"></Star>
+                    <Star className="md:w-5 w-3"></Star>
                   </span>
                   <span>{card.downloads} M</span>
                 </div>
-                <div className="text-lg font-semibold">
+                <div className="md:text-lg   text-sm font-semibold">
                   <span>{card.size} MB</span>
                 </div>
               </div>
             </div>
           </div>
-          <button onClick={()=>handleUnstall(card.id)} className="bg-[#00d390] py-2 px-3 rounded-md cursor-pointer text-white font-semibold text-lg">
+          <button onClick={()=>handleUnstall(card.id)} className="bg-[#00d390] py-2 md:px-3  px-2 rounded-md cursor-pointer text-white font-semibold md:text-lg">
             Unstall
           </button>
         </div>

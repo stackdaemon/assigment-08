@@ -41,14 +41,14 @@ useEffect(() => {
   }, [search, card]);
   return (
     <div className="w-11/12 mx-auto mt-20">
-       <div className="text-center leading-10 p-16">
-        <h1 className="text-4xl font-semibold">Our All Applications</h1>
-        <p className="text-[#99a3ad]">
+       <div className="text-center leading-10 md:p-16 p-4 ">
+        <h1 className="md:text-4xl text-3xl font-semibold">Our All Applications</h1>
+        <p className="text-[#99a3ad] max-sm:text-sm max-sm:mt-1">
          Explore All Apps on the Market developed by us. We code for Millions
         </p>
       </div>
-      <div className="flex max-sm:flex-col-reverse gap-5 justify-between items-center py-5 ">
-        <h1 className="text-3xl max-sm:text-xl font-semibold">
+      <div className="flex max-sm:flex-col-reverse gap-5 justify-between items-center sm:py-5 py-3 md:py-10 px-3">
+        <h1 className="text-3xl max-sm:text-lg font-semibold">
           ({filteredCard.length}) Apps Found
         </h1>
         {/* search */}

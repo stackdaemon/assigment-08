@@ -12,3 +12,8 @@ body{
 }
 @import "tailwindcss";
 @plugin "daisyui";
+
+
+.a{
+       @apply hover:border-b-2 border-violet-500 transition duration-400  hover:text-violet-400 pb-1
+}

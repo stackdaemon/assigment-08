@@ -1,6 +1,7 @@
 import { Github } from "lucide-react";
 import React from "react";
 import { Link, NavLink } from "react-router";
+import logo from '../../assets/logo.png'
 
 const Navbar = () => {
   return (
@@ -47,7 +48,7 @@ const Navbar = () => {
           </ul>
         </div>
         <Link to="/" className="flex  items-center gap-1">
-          <img className="w-10 h-10" src="/logo.png" alt="" />
+          <img className="w-10 h-10" src={logo} alt="" />
           <h1 className="font-semibold text-lg text-violet-700">HERO.IO</h1>
         </Link>
       </div>

@@ -1,57 +1,85 @@
 import React from "react";
-
+import logo from "../../assets/logo.png";
+import { Facebook, Instagram, Linkedin, Mails } from "lucide-react";
 const Footer = () => {
   return (
     <div>
-      <footer className="bg-black text-gray-300  py-12">
+      <footer className="bg-[#001931] text-gray-300  py-12">
         <div className="grid md:grid-cols-5 gap-8 w-11/12 mx-auto">
           <div>
-            <h3 className="text-white font-semibold mb-2">
-              CS — Ticket System
-            </h3>
-            <p className="text-sm">
-              Lorem Ipsum is simply dummy text of the printing and typesetting
-              industry. Lorem Ipsum has been the industry's standard dummy text
-              ever since the 1500s, when an unknown printer took a galley of
-              type and scrambled it to make a type specimen book.
+            <div>
+              <img className="w-13 inline mr-2" src={logo} alt="" />
+              <span className="text-lg font-bold text-violet-500">HERO.IO</span>
+            </div>
+            <p className="text-sm mt-4">
+              Hero is your ultimate productivity companion — designed to help
+              you stay organized, focused, and efficient every day. Take quick
+              notes, set smart reminders, and manage tasks in one beautiful,
+              easy-to-use app.
             </p>
           </div>
           <div>
             <h4 className="text-white font-semibold mb-2">Company</h4>
             <ul className="space-y-1 text-sm">
-              <li>About Us</li>
-              <li>Our Mission</li>
-              <li>Contact Saled</li>
+              <li >
+                <a className="a" href="">About Us</a>
+              </li>
+              <li >
+                <a className="a" href="">Our Mission</a>
+              </li>
+              <li >
+                <a className="a" href="">Contact Saled</a>
+              </li>
             </ul>
           </div>
           <div>
             <h4 className="text-white font-semibold mb-2">Services</h4>
             <ul className="space-y-1 text-sm">
-              <li>Products & Services</li>
-              <li>Customer Stories</li>
-              <li>Download Apps</li>
+              <li >
+                <a className="a" href="">Products & Services</a>
+              </li>
+              <li >
+                <a className="a" href="">Customer Stories</a>
+              </li>
+              <li >
+                <a className="a" href="">Download Apps</a>
+              </li>
             </ul>
           </div>
           <div>
             <h4 className="text-white font-semibold mb-2">Information</h4>
             <ul className="space-y-1 text-sm">
-              <li>Privacy Policy</li>
-              <li>Terms & Conditions</li>
-              <li>Join Us</li>
+              <li >
+                <a className="a" href="">Privacy Policy</a>
+              </li>
+              <li >
+                <a className="a" href="">Terms & Conditions</a>
+              </li>
+              <li >
+                <a className="a" href="">Join Us</a>
+              </li>
             </ul>
           </div>
           <div>
             <h4 className="text-white font-semibold mb-2">Social Links</h4>
-            <ul className="space-y-1 text-sm">
-              <li>@CS — Ticket System</li>
-              <li>@CS — Ticket System</li>
-              <li> @CS — Ticket System</li>
-              <li>support@ph.com</li>
+            <ul className="space-y-1 text-sm flex gap-3 items-center">
+              <li className="cursor-pointer ">
+                <Facebook />
+              </li>
+              <li className="cursor-pointer ">
+                <Linkedin />
+              </li>
+              <li className="cursor-pointer ">
+                <Mails />
+              </li>
+              <li className="cursor-pointer ">
+                <Instagram />
+              </li>
             </ul>
           </div>
         </div>
         <div className="text-center md:text-center text-gray-500 text-sm mt-4">
-          © 2025 CS — Ticket System.
+          hero.io
           <br className="block md:hidden" /> All rights reserved.
         </div>
       </footer>
