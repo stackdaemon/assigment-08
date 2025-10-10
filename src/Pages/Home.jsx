@@ -34,7 +34,7 @@ const Home = () => {
         }
         {/* see all btn */}
         <div className="flex justify-center  items-center mb-5">
-          <Link to="/app">
+          <Link to="/apps">
             <button
               to="/app"
               className="  bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)] py-2 px-3 rounded-md cursor-pointer text-white "

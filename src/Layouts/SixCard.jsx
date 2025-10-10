@@ -20,13 +20,13 @@ const SixCard = ({ item }) => {
         <div className="card-actions justify-between">
           <div className="bg-[#f1f5e8] py-1 px-3 text-[#09d493] flex gap-1">
             <span>
-              <Download />
+              <Download className="w-5"/>
             </span>
-            <span>{item.downloads} M</span>
+            <span className="font-semibold ">{item.downloads} M</span>
           </div>
           <div className="bg-[#fff0e1] text-[#ff8811] py-1 px-3 flex items-center gap-1">
             <span>    <Star className="w-[18px]"/></span>
-            <span>{item.ratingAvg}</span>
+            <span  className="font-semibold ">{item.ratingAvg}</span>
           </div>
         </div>
       </div>

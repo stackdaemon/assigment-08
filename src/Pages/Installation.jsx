@@ -17,10 +17,10 @@ const Installation = () => {
 
 const sortItem =(()=>{
      if(sortOrder==='size-asc'){
-          return [...installation].sort((a,b)=>a.size - b.size)
+          return [...installation].sort((a,b)=>a.downloads - b.downloads)
      }
      else if (sortOrder==='size-dasc'){
-          return [...installation].sort((a,b)=> b.size -a.size)
+          return [...installation].sort((a,b)=> b.downloads -a.downloads)
      }
      else{
         return installation
